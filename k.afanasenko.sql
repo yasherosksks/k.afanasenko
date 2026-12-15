@@ -24,7 +24,7 @@ DROP DATABASE IF EXISTS "k.afanasenko";
 -- Name: k.afanasenko; Type: DATABASE; Schema: -; Owner: -
 --
 
-CREATE DATABASE "k.afanasenko" WITH TEMPLATE = template0 ENCODING = 'UTF8' LOCALE_PROVIDER = libc LOCALE = 'Russian_Russia.1251';
+CREATE DATABASE "k.afanasenko" WITH TEMPLATE = template0 ENCODING = 'UTF8';
 
 
 \unrestrict ygjbiW2h5B7UxiOTCOed95hY3DndcLFeiRVny8gKrmSiiWa2urqr8G1xCyfM3an
